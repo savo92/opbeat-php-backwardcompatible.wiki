@@ -1,4 +1,3 @@
-## Override the error message
 In the current version, the error message is only a simple white page with a generic error (which is very not user friendly but will be improved soon). You can have different ways to override it:
 * Pass a callable to Opbeat_Initializer::load
 * Write your custom error handlers and use the client's helper function
